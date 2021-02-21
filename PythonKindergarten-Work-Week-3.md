@@ -2,7 +2,7 @@ WEEK 3
 ### WORK COMPLETED
 - set up Entity Framework and connected it with Database
 - tested the ETF
-- set up vagrantfile and testing
+- set up the vagrantfile and testing
 - getting the Minitwit simulator api up and running
 - 
 
