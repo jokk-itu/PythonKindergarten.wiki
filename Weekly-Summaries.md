@@ -1,16 +1,159 @@
-## **WEEK 3**
-### WORK COMPLETED
-- set up Entity Framework and connected it with Database
-- tested the ETF
-- set up the vagrantfile and testing
-- getting the Minitwit simulator api up and running
-- dependencies graph completed
-- show the correct profile picture
+# Table of contents
+* [Week 7](#Week-7)
+* [Week 6](#Week-6)
+* [Week 5](#Week-5)
+* [Week 4](#Week-4)
+* [Week 3](#Week-3)
+* [Week 2](#Week-2)
+* [Week 1](#Week-1)
 
-### WORK TO DO:
-- implementation of user login
-- continue working on front-end
-- keep track of dependencies
-- clean-up folder structure
-- change format of PublishDate in Post
+***
 
+# Week 7
+## 📝Summary of this week
+
+
+## 🔍Main focus
+
+
+## ✔ Changelog from last release
+
+
+## 📷 Screenshots
+
+
+
+***
+
+# Week 6
+## 📝Summary of this week
+This week, the main focus has been to add the monitoring tools for our system. This can be accessed from the link added to the misc. We have also have had some focus on improving the front-end user experience of our MiniTwit application. This has resulted in a new authentication method using cookies, as well as a redesign.
+
+## 🔍Main focus
+- Implementing monitoring
+- Improving front-end experience
+
+## ✔ Changelog from last release
+- Add authentication and authorization to Startup.cs 68d9405
+- Add logout and login endpoints using CookieAuthentication e1cbebe
+- Add Error.razor 72498ce
+- Add CustomAuthenticationStateProvider.cs to use AuthorizeView a2cb826
+- Authorization and Authentication using Cookies works dbd215d
+- MyTimeLine and UserTimeLine works with the new LoginSystem efe78ad
+- Remove NagivateManager and Notifications in Views 5e6ad38
+- Added new main design 16fe7eb
+- Apply new design to messages/public timeline 69b7662
+- Adapt register/login to the new design language 5331709
+- Implement new design on my timeline cc01c2a
+- Bugfixes 0008649
+- Add new design to User timeline 5ae8c65
+
+## 📷 Screenshots
+![image](https://user-images.githubusercontent.com/20386318/111085082-0d122600-8516-11eb-84bb-5e1c0c781416.png)
+![image](https://user-images.githubusercontent.com/20386318/111085090-156a6100-8516-11eb-8f8a-4be37df1f45c.png)
+![image](https://user-images.githubusercontent.com/20386318/111085095-1c916f00-8516-11eb-9cc3-3694af4329d2.png)
+![image](https://user-images.githubusercontent.com/20386318/111085106-27e49a80-8516-11eb-96a0-6ca1f5bb4b50.png)
+![image](https://user-images.githubusercontent.com/20386318/111085114-2dda7b80-8516-11eb-8087-05b43486c144.png)
+
+***
+
+# Week 5
+## 📝Summary of this week
+This week, the main focus has been to implement a new database solution, as well as a making the deployment of the system automatic. We have also had focus on improving front end, with implementing login, add missing functionality to the timeline and so on. We also have worked on other fixes to ensure everything working with the API
+
+## 🔍Main focus
+- Working on the Travis pipeline and automatic deployment
+- Fixes to ensure API working
+- Front-end improvements
+
+## ✔ Changelog
+- Fixed pipeline
+- Fixed issues in API
+- Changed database
+- Fixed statuscodes
+- Made changes to latest
+- Added API IP whitelisting
+- Added ability to follow from front-end
+- Added limitation to amount of messages displayed in front-end
+- Improvements to "my timeline"
+
+## 📷 Screenshots
+![image](https://user-images.githubusercontent.com/20386318/110288388-37c91f80-7fe8-11eb-8ead-58ba80d1b3cd.png)
+![image](https://user-images.githubusercontent.com/20386318/110288414-40215a80-7fe8-11eb-83b2-d22957c405f5.png)
+![image](https://user-images.githubusercontent.com/20386318/110288476-5af3cf00-7fe8-11eb-9fff-8f80bb09e933.png)
+![image](https://user-images.githubusercontent.com/20386318/110288538-76f77080-7fe8-11eb-8b30-6dfde224a063.png)
+
+***
+
+# Week 4
+## 📝Summary of this week
+This week, the main focus has been to try to implement a Travis pipeline. However, after many hours with work, we did not succeed, and have decided to work more on this next week. This release do contain an attempt to make it work, and it was as close as we got during this week. The Travis pipeline builds fine, but is not able to deploy. There has also been some small additions to the front-end.
+
+## 🔍Main focus
+- Working on the Travis pipeline
+
+## ✔ Changelog
+- Implemented a Travis file
+- Added dockerfile
+- Adapted our Vagrant file to our new pipeline
+- Fixed bug with messages not showing in front-end
+- Added possibility to post messages from "my timeline"
+- Fixed bug where it was not possible to sign up for a user from front-end
+
+## 📷 Screenshots
+![image](https://user-images.githubusercontent.com/20386318/109433088-d49b2400-7a0e-11eb-8867-b186c029f1b5.png)
+![image](https://user-images.githubusercontent.com/20386318/109433096-dfee4f80-7a0e-11eb-95a7-ce23fa4f9f82.png)
+
+***
+
+# Week 3
+## 📝Summary of this week
+This week, the main focus has been to implement the EntityFramework to the API, as well as creating a dependency graph. [The dependency graph can be found here](https://github.com/jokk-itu/PythonKindergarten/blob/master/MiniTwit-deps.png). We also tested the new API to the test given in class, and deployed it to a [server](https://206.81.16.21:5001/). It was also spent some time adjusting our API to the simulation endpoints. There has also been some minor changes to the front-end, however this was not a high priority this week.
+
+## 🔍Main focus
+- Implementing the EntityFramework
+- Log dependencies and create a dependency graph
+- Deploying and adjusting to the simulator endpoints
+
+## ✔ Changelog
+- Implemented the Entity Framework
+- Changed endpoints in API to fit with simulation
+- Added Vagrantfile and deployed for the first time
+- [Created a dependencies graph](https://github.com/jokk-itu/PythonKindergarten/blob/master/MiniTwit-deps.png)
+- Changes on timeline (user information)
+
+## 📷 Screenshots
+**Public timeline**
+![image](https://user-images.githubusercontent.com/20386318/108675557-40e5c700-74e7-11eb-8281-12d2f37117da.png)
+
+**Login**
+![image](https://user-images.githubusercontent.com/20386318/108636512-f8e28800-7485-11eb-8f2c-de8ea45d3db7.png)
+
+**Register** 
+![image](https://user-images.githubusercontent.com/20386318/108636436-78238c00-7485-11eb-8c93-d11741869bd7.png)
+
+
+***
+
+# Week 2
+## 📝Summary of this week
+For this release, the MiniTwit-application has been refactored into a C# application. We have created a backend with a API living up to the specs given during class, as well as a front-end where some functionality have been implemented. We have also discussed and written a contribute.md file, which contains information about how we as a group and others will contribute to the project.
+
+## 🔍Main focus
+- Refactoring the old application into a semi-working C# application.
+- Discussing and writing a contribute.md file
+
+## ✔ Changelog
+- Adding a .gitignore
+- Creating a API
+- Adding a controller and a repository
+- Implementing the different timeline-views, depending on the pagepath
+- Added page for login/register
+- Implemented the old CSS
+- Made messages from the API visible in the View
+- Added method for getting the link to display the users Gravatar-profilepicture
+
+***
+
+# Week 1
+- Released the minitwit project for python3
