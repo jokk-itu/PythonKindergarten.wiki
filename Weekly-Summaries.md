@@ -11,17 +11,36 @@
 
 # Week 7
 ## 📝Summary of this week
-
+This week, the main focus has been to do improvements to our pipeline. We have implemented automatic release, as well as code check and refactoring with Sonnarscanner and Roslynator. However, there are still some work that need to be done on Roslynator, and it is therefore disabled for now. We have also implemented some small changes to front end and a flag tool/profanity filter.
 
 ## 🔍Main focus
-
+- Improvements to the Travis pipeline
+- Front end fixes and profanity filter
 
 ## ✔ Changelog from last release
+- Implemented follows count
+- Bug fixes
+- Implemented follows count in front end
+- Implemented followscount in backend
+- Fix typo in API test script.
+- Add script for calculating the average response time on API.
+- Added flag tool/profanity filter
+- Finished profanity filter with tests
+- Folder restructuring
+- Change directory for Templates into python_minitwit
+- Add depenency file as text
+- Add better folder structure.
+- Add analyzers in ruleset file
+- Added sonar_login
+- Fix typo in travis.yml
+- Add roslynator as static code check
+- Deleted the scripts and css for UiKit in index.html
+- Added new bootstrap alerts, removed uikit, fixed footer
 
 
 ## 📷 Screenshots
-
-
+![image](https://user-images.githubusercontent.com/20386318/111922526-9687a200-8a9a-11eb-8f8a-14f95d6a4a7a.png)
+![image](https://user-images.githubusercontent.com/20386318/111922531-a4d5be00-8a9a-11eb-9c56-b38abbde2316.png)
 
 ***
 
