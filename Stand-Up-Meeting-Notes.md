@@ -1,8 +1,8 @@
 # Week 8
 1. **What was the biggest task the group solved during the last week?**
 
-   We used most of our time trying to develop our pipeline further, by adding codechecks, as well as automatic 
-   release. We are also looking into automatic refactoring and testing.
+   We used most of our time trying to develop our pipeline further, by adding static code analysis, as well as automatic 
+   release. We have also implemented basic chat functionality which we intend to further develop later and we are looking into automatic refactoring and testing.
 
 2. **What is the biggest road block that the group has to sort out as soon as possible to proceed with work?**
 
