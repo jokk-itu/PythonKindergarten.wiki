@@ -1,4 +1,5 @@
 # Table of contents
+* [Week 8](#Week-8)
 * [Week 7](#Week-7)
 * [Week 6](#Week-6)
 * [Week 5](#Week-5)
@@ -6,6 +7,34 @@
 * [Week 3](#Week-3)
 * [Week 2](#Week-2)
 * [Week 1](#Week-1)
+
+***
+
+# Week 8
+## 📝Summary of this week
+The main focus this week has been to implement logging and get Kibana up and running, which we successfully did. We did also implement ability to send direct messages between users, however it is currently all in one thread. We did also add a search bar, so that users of MiniTwit now are able to search for users form the front end.
+
+## 🔍Main focus
+* Implementing direct messages
+* Implementing logging
+
+## ✔ Changelog from last release
+* Added postmortem for bug placement
+* Added SLA
+* Fix error message Unauthorized in UserTime view
+* Changes to the Travis pipeline
+* Add docker-compose file for database server
+* Added basic chat functionality
+* Bufixes
+* Added ability to search for user
+* Add Microsoft.Logging injection
+* Add MQTT chat client over WS to support Blazor limitations
+* Add private user chat using RabbitMQ
+
+## 📷 Screenshots
+![image](https://user-images.githubusercontent.com/20386318/112770016-c5ff5700-9024-11eb-9aaf-5cb5472c7d54.png)
+![image](https://user-images.githubusercontent.com/20386318/112770037-e0d1cb80-9024-11eb-8734-73a725420a69.png)
+![image](https://user-images.githubusercontent.com/20386318/112770051-f1824180-9024-11eb-9a5f-e14b7e7e9052.png)
 
 ***
 
