@@ -12,7 +12,7 @@
 
 # Week 8
 ## 📝Summary of this week
-The main focus this week has been to implement logging and get Kibana up and running, which we successfully did. We did also implement ability to send direct messages between users, however it is currently all in one thread. We did also add a search bar, so that users of MiniTwit now are able to search for users form the front end.
+The main focus this week has been to implement logging and get Kibana up and running, which we successfully did. We did also implement ability to send direct messages between users, however there is currently no message persistence. We did also add a search bar, so that users of MiniTwit now are able to search for users form the front end.
 
 ## 🔍Main focus
 * Implementing direct messages
