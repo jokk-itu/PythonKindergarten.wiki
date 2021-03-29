@@ -6,8 +6,9 @@
    
 2. **What is the biggest road block that the group has to sort out as soon as possible to proceed with work?**
    No big road blocks, but we would like to setup nginx to avoid different ips and ports for monitoring, logging, database etc.
-   Figure out how to manage logs (ex. TTL on logs)
+   Figure out how to do log rotation
 
 3. **With the other groups, we would like to share the following:**
 
+   How did others handle log rotation?
    How did you approach installing ES? Seems very memory hungry and was not possible to basic droplet.
