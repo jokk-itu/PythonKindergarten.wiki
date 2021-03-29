@@ -1,6 +1,6 @@
 # Week 8
 1. **What was the biggest task the group solved during the last week?**
-* Implementation of logging in our C# project (using Serilog) and setup of ELK stack. (had to upgrade droplet due to ES mem consumption)
+* Implementation of logging in our C# project (using Serilog) and setup of ELK stack. (had to upgrade droplet due to ES mem consumption). Asynchronously pushing logs directly to ES from Serilog
 * Implementation of basic direct messages using RabbitMQ and MQTT over WS. No message persistence, but supports private and group chats (not implemented in frontend yet)
 * Implementation of user search bar.
    
