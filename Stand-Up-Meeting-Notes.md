@@ -1,14 +1,12 @@
 # Week 8
 1. **What was the biggest task the group solved during the last week?**
-
-   We used most of our time trying to develop our pipeline further, by adding static code analysis, as well as automatic 
-   release. We have also implemented basic chat functionality which we intend to further develop later and we are looking into automatic refactoring and testing.
-
+* Implementation of logging in our C# project (using Serilog) and setup of ELK stack. (had to upgrade droplet due to ES mem consumption)
+* Implementation of basic direct messages using RabbitMQ and MQTT over WS. No message persistence, but supports private and group chats (not implemented in frontend yet)
+* Implementation of user search bar.
+   
 2. **What is the biggest road block that the group has to sort out as soon as possible to proceed with work?**
-
-   One of our biggest road blocks at the moment is that we do not have to much coverage with our current tests. 
-   This is something we have to look further into.
+   No big road blocks, but we would like to setup nginx to avoid different ips and ports for monitoring, logging, database etc.
 
 3. **With the other groups, we would like to share the following:**
 
-   We would like to hear some reflections from the other groups about test coverage tools.
+   How did you approach installing ES? Seems very memory hungry and was not possible to basic droplet.
