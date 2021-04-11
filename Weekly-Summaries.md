@@ -1,4 +1,5 @@
 # Table of contents
+* [Week 9 and Easter break](#Week-9-and-Easter-break)
 * [Week 8](#Week-8)
 * [Week 7](#Week-7)
 * [Week 6](#Week-6)
@@ -7,6 +8,28 @@
 * [Week 3](#Week-3)
 * [Week 2](#Week-2)
 * [Week 1](#Week-1)
+
+***
+
+# Week 9 and Easter break
+## 📝Summary of this week
+During week 9 and the Easter break we have mainly focused on maintenance as well as logging. We now have a working logging setup (which also deletes logs after a while). We have also added license to our project (we choose Apache due to little to none limits it gives us). There have also been some work to the pipeline regarding tests, but this is not done yet. We also had some down periods during these times, so we have worked to fix this. We have also started looking into Docker Swarms.
+
+## 🔍Main focus
+- Maintenance
+- Logging
+- Testing in pipeline
+
+## ✔ Changelog from last release
+Add grafana dasboard as json file in grafana directory
+Edit prometheus.yml to support prometheus:9090 endpoint
+Edit TravisFile to support new user on Digitalocean
+Re-enable ES logging
+Add License for project
+Update READ.ME
+
+## 📷 Screenshots
+Nothing new to show
 
 ***
 
