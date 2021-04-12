@@ -1,1 +1,0 @@
-We have decided to separate our client and API in our Blazor-project, so we easily can scale the API while we keep only one client/front-end. As our front-end is a WebAssembly-app, it runs on the users computer. There is therefore no good reason to scale our client/front-end.
