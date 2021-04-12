@@ -5,7 +5,7 @@
 * Worked on implementing Codecoverage in Sonarcloud and enhance testing 
    
 2. **What is the biggest road block that the group has to sort out as soon as possible to proceed with work?**
-* Nothing in particular, just need more time
+* Nothing in particular, just need more time + the simulator not working
 
 3. **With the other groups, we would like to share the following:**
 * Nothing in particular
