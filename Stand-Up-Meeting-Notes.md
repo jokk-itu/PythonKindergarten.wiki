@@ -1,3 +1,17 @@
+# Week 9
+1. **What was the biggest task the group solved during the last week?**
+* Re-enabled logging (after adding Index Lifetime Policy)
+* Moved to new servers and DigitalOcean account (due to trial issues)
+* Worked on implementing Codecoverage in Sonarcloud and enhance testing 
+   
+2. **What is the biggest road block that the group has to sort out as soon as possible to proceed with work?**
+* Nothing in particular, just need more time
+
+3. **With the other groups, we would like to share the following:**
+* Nothing in particular
+
+***
+
 # Week 8
 1. **What was the biggest task the group solved during the last week?**
 * Implementation of logging in our C# project (using Serilog) and setup of ELK stack. (had to upgrade droplet due to ES mem consumption). Asynchronously pushing logs directly to ES from Serilog
