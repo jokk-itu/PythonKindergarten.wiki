@@ -1,4 +1,5 @@
 # Table of contents
+* [Week 10](#Week-10)
 * [Week 9 and Easter break](#Week-9-and-Easter-break)
 * [Week 8](#Week-8)
 * [Week 7](#Week-7)
@@ -8,6 +9,22 @@
 * [Week 3](#Week-3)
 * [Week 2](#Week-2)
 * [Week 1](#Week-1)
+
+***
+
+# Week 10
+## 📝Summary of this week
+The main focus of this week has been to implement the Docker Swarm and make it work. We had some issues with latest, which is now resolved. There were luckily no lost requests. We have also worked on getting codecoverage on sonarcloud, as well as migrating from Travis to Github Actions.
+
+## 🔍Main focus
+- Docker Swarm
+- Getting codecoverage on sonarcloud
+- Migrating from Travis to Github Actions.
+
+## ✔ Changelog from last release
+
+## 📷 Screenshots
+Nothing new to show
 
 ***
 
