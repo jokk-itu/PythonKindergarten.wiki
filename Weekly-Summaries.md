@@ -22,6 +22,11 @@ The main focus of this week has been to implement the Docker Swarm and make it w
 - Migrating from Travis to Github Actions.
 
 ## ✔ Changelog from last release
+* Create an initial CI for releases
+* Add internal ip address of production server
+* Fix issues in Latest
+* Add log information
+* Fixed issues with Latest
 
 ## 📷 Screenshots
 Nothing new to show
