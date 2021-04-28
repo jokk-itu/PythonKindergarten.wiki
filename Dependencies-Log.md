@@ -36,5 +36,5 @@
 - "Server" -> "BlazorWebAssembly"
 - "Client" -> "Nuget"
 - "Server" -> "SonarCloud" 
-- "Server" -> "Infersharp"
+
 
