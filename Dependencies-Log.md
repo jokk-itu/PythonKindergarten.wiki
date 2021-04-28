@@ -1,4 +1,4 @@
-### **Dependencies of Week 3**
+### **Dependencies**
 (taken from digraph MT)
 - "Mini-twit" -> "Client"
 - "Mini-twit" -> "Server"
@@ -24,7 +24,7 @@
 - "Server" -> "Docker"
 - "Server" -> "Kibana"
 - "Server" -> "Prometheus"
-- "Server" -> "SonarScanner" (confirm)
+- "Server" -> "SonarScanner" 
 - "Server" -> "DigitalOcean"
 - "Server" -> "Grafana"
 - "Server" -> "Travis" (i.e. was a dependency until migration to Github Actions)
@@ -35,7 +35,6 @@
 - "Client" -> "Xunit"
 - "Server" -> "BlazorWebAssembly"
 - "Client" -> "Nuget"
-- "Server" -> "SonarCloud" (confirm)
-
-- "Server" -> "Infersharp" (Did we decide on choosing this second static tool analysis?")
+- "Server" -> "SonarCloud" 
+- "Server" -> "Infersharp"
 
