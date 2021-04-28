@@ -16,5 +16,16 @@
 - "Server"->".NET. 5.0"
 - "Server"-> "Mini-twitRepository"
 - "Mini-twitDBContext" -> "Mini-twitRepository"
-
-(consider Asp.NetCore)
+- "Client" -> "DigitalOcean"
+- "Client" -> "Vagrant"
+- "Client"-> "Docker"
+- "Client" -> "Asp.NetCore"
+- "Server" -> "Github Actions"
+- "Server" -> "Docker"
+- "Server" -> "Kibana"
+- "Server" -> "Prometheus"
+- "Server" -> "Sonarcloud"
+- "Server" -> "DigitalOcean"
+- "Server" -> "Grafana"
+- "Server" -> "Travis" (i.e. was a dependency until migration to Github Actions)
+- "Server" -> "Asp.NetCore"
