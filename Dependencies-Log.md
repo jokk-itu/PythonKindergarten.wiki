@@ -24,8 +24,18 @@
 - "Server" -> "Docker"
 - "Server" -> "Kibana"
 - "Server" -> "Prometheus"
-- "Server" -> "Sonarcloud"
+- "Server" -> "SonarScanner" (confer)
 - "Server" -> "DigitalOcean"
 - "Server" -> "Grafana"
 - "Server" -> "Travis" (i.e. was a dependency until migration to Github Actions)
 - "Server" -> "Asp.NetCore"
+- "Server" -> "Postgres"
+- "Server" -> "Docker-Compose"
+- "Server" -> "DockerHub"
+- "Client" -> "Xunit"
+- "Server" -> "BlazorWebAssembly"
+- "Client" -> "Nuget"
+
+
+- "Server" -> "Infersharp" (Did we decide on choosing this second static tool analysis?")
+
