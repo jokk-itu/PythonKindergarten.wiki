@@ -24,7 +24,7 @@
 - "Server" -> "Docker"
 - "Server" -> "Kibana"
 - "Server" -> "Prometheus"
-- "Server" -> "SonarScanner" (confer)
+- "Server" -> "SonarScanner" (confirm)
 - "Server" -> "DigitalOcean"
 - "Server" -> "Grafana"
 - "Server" -> "Travis" (i.e. was a dependency until migration to Github Actions)
@@ -35,7 +35,7 @@
 - "Client" -> "Xunit"
 - "Server" -> "BlazorWebAssembly"
 - "Client" -> "Nuget"
-
+- "Server" -> "SonarCloud" (confirm)
 
 - "Server" -> "Infersharp" (Did we decide on choosing this second static tool analysis?")
 
