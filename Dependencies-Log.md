@@ -29,6 +29,7 @@
 - "Server" -> "Grafana"
 - "Server" -> "Travis" (i.e. was a dependency until migration to Github Actions)
 - "Server" -> "Asp.NetCore"
+- "Server" -> "Nuget"
 - "Server" -> "Postgres"
 - "Server" -> "Docker-Compose"
 - "Server" -> "DockerHub"
