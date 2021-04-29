@@ -36,5 +36,6 @@
 - "Server" -> "BlazorWebAssembly"
 - "Client" -> "Nuget"
 - "Server" -> "SonarCloud" 
+- "Server" -> "CodeQL"
 
 
