@@ -38,5 +38,6 @@
 - "Client" -> "Nuget"
 - "Server" -> "SonarCloud" 
 - "Server" -> "CodeQL"
+- "Server" -> "RabbitMQ"
 
 
