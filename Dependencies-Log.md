@@ -8,6 +8,8 @@
 - "Client" -> "Blazor"
 - "Client" -> ".NET. 5.0"
 - "Client" -> "Pages/"
+- "Client" -> "Shared"
+- "Client" -> "Tests"
 - "Server" -> "Newtonsoft.Json"
 - "Server" -> "System.Net.Http"
 - "Server" -> "EntityFrameworkCore.SQLite"
