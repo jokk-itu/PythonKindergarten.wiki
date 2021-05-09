@@ -37,7 +37,7 @@
 - "Server" -> "Docker-Compose"
 - "Server" -> "DockerHub"
 - "Client" -> "Xunit"
-- "Server" -> "BlazorWebAssembly"
+- "Server" -> "Blazor WebAssembly"
 - "Client" -> "Nuget"
 - "Server" -> "SonarCloud" 
 - "Server" -> "CodeQL"
