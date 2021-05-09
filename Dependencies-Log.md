@@ -40,7 +40,7 @@
 - "Server" -> "DockerHub"
 - "Client" -> "Xunit"
 - "Server" -> "Blazor WebAssembly"
-- "Client" -> "Nuget"
+- "Client" -> "NuGet"
 - "Server" -> "SonarCloud" 
 - "Server" -> "CodeQL"
 - "Server" -> "ZeroSSL"
