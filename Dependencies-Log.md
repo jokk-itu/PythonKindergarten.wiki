@@ -1,5 +1,5 @@
 ### **Dependencies**
-(taken from digraph MT)
+(format adapted from digraph MT)
 - "Mini-twit" -> "Client"
 - "Mini-twit" -> "Server"
 - "Client" -> "Server"
