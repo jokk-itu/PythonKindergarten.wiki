@@ -1,4 +1,5 @@
 # Table of contents
+* [The last weeks](#The-last-weeks)
 * [Week 10](#Week-10)
 * [Week 9 and Easter break](#Week-9-and-Easter-break)
 * [Week 8](#Week-8)
@@ -9,6 +10,20 @@
 * [Week 3](#Week-3)
 * [Week 2](#Week-2)
 * [Week 1](#Week-1)
+
+***
+
+# The last weeks
+## 📝Summary of this week
+The main focus these last few weeks has been to fix issues related to the addition of Docker Swarm, as well as finalizing the migration from Travis to Github Action. We have also added one more analysis tool (CodeQl).
+
+## 🔍Main focus
+* Fixing issues related to Docker Swarm
+* Finalizing migration to Github Action
+* Adding one more analysis tool
+
+## ✔ Changelog from last release
+**Too long to add**
 
 ***
 
